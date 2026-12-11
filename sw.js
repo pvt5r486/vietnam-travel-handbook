@@ -1,4 +1,4 @@
-const CACHE = 'vietnam-handbook-v5';
+const CACHE = 'vietnam-handbook-v6';
 const CORE = ['./', './index.html', './manifest.webmanifest'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));
